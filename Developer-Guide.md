@@ -6,7 +6,7 @@
 * VSCode ESLint plugin (optional, but strongly recommended!) (https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 
 ### Preparation:
-- Checkout code from https://github.com/stoqey/ib.git
+- Checkout code from https://github.com/stoqey/ib.git (overhaul/port-ts branch for now)
 - Go to checkout folder and run `npm install`
 
 ### Build commands
