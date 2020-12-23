@@ -5,6 +5,10 @@
 * VSCode (https://code.visualstudio.com/)
 * VSCode ESLint plugin (optional, but strongly recommended!) (https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 
+### Preparation:
+- Checkout code from https://github.com/stoqey/ib.git
+- Go to checkout folder and run `npm install`
+
 ### Build commands
 
 - Build the library code to /dist folder
@@ -25,6 +29,11 @@
 - Build a full release. 
 This includes running tests, building /dist folder and creating API documentation.
 `npm run release`
+
+### Debugging:
+
+- Go to root folder and run `code .`
+- Press F5 to run all test files (*.spec.ts) with mocha-runner and attached the VSCode debugger.
 
 ### Rules 
 
