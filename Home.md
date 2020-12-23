@@ -1,1 +1,1 @@
-Welcome to the ib wiki!
+[Developer Guide](https://github.com/stoqey/ib/wiki/Developer-Guide)
