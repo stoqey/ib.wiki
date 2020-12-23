@@ -14,10 +14,10 @@
 - Build the library code to /dist folder
 `npm run build`
 
-- Build ESLint on the library code.
+- Run ESLint on the library code.
 `npm run lint`
 
-- Run the library code.
+- Run the library test code.
 `npm test`
 
 - Create development (internal) documentation to /doc-dev folder
