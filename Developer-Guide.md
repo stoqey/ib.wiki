@@ -49,3 +49,4 @@ TODO: add stoqey.github.io repo a submodule to ib repo, so that there is only 1 
 
 - When you change code or add new code, make sure `npm run lint` outputs 0 errors and 0 warnings.
 - Before your push changes, run `npm run release` to verify build works, all tests succeed and documentation is updated.
+- If public interfaces or public interface docu has changed, make sure to update  https://github.com/stoqey/stoqey.github.io/tree/master/ib-doc as well (TODO: automate this) 
