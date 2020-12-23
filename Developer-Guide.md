@@ -26,9 +26,19 @@
 - Create public API documentation to /doc folder
 `npm run doc`
 
+Note that the API Documentation on the github Welcome Page links to stoqey.github.io repository (not ib repository)
+
+Make sure to update it on stoqey.github.io as well if it has changed ( https://github.com/stoqey/stoqey.github.io/tree/master/ib-doc )
+
+TODO: add stoqey.github.io repo a submodule to ib, so that there is only 1 single place where to push/pull docu from.
+
 - Build a full release. 
 This includes running tests, building /dist folder and creating API documentation.
 `npm run release`
+
+Note that the API Documentation on the github Welcome Page links to stoqey.github.io repository (not ib repository)
+
+TODO: add stoqey.github.io repo a submodule to ib repo, so that there is only 1 single place where to push/pull docu from.
 
 ### Debugging:
 
