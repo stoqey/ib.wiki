@@ -26,7 +26,7 @@
 `npm run lint`
 
 - Run the library test code:
-`npm test`
+`npm test` or F5 in VSCode
 
 - Create development (internal) documentation to /doc-dev folder:
 `npm run doc:dev`
