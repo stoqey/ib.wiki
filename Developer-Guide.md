@@ -50,5 +50,5 @@ This includes running ESLint, tests, building /dist folder and creating the Publ
 - Implement and test your changes.
 - Run `npm run release` successfully
 - If content on pages\ib-doc submodule has been changed, commit the changes and push it.
-- Commit changes and push changes on your development branch.
+- Commit and push changes on your development branch.
 - Create a Pull-Request to master.
