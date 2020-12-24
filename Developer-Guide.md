@@ -20,7 +20,7 @@
 ### Build commands
 
 - Build the library code to /dist folder:
-`npm run build` or Shift+Ctrl+B in VSCode
+`npm run build` or `Shift+Ctrl+B` in VSCode
 
 - Run ESLint on the library code:
 `npm run lint`
