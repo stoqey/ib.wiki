@@ -4,7 +4,8 @@
 
 * node.js (https://nodejs.org/)
 * VSCode (https://code.visualstudio.com/)
-* VSCode ESLint plugin (optional, but strongly recommended!) (https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* VSCode Prettier Plugin (https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+* VSCode ESLint Plugin (optional, but strongly recommended!) (https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 
 ### Preparation:
 
