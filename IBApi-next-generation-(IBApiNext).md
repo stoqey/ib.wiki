@@ -47,7 +47,7 @@ Example:
 ```
 * The "IB Shell"<br>
 Every function on the IBApiNext will have a command line tool to run to from console.<br>
-These tools serve as demo code, utilities for i.e., quickly searching contract ID, can be used for testing or you can event trade on console (or via.sh scripts) rather than from TWS – if you want to :)<br>
+These tools serve as demo code, utilities for i.e., quickly searching contract ID, can be used for testing or you can even trade on console (or via .sh scripts) rather than from TWS – if you want to :)<br>
 See https://github.com/stoqey/ib/tree/api-next/src/tools <br>
 Example:<br>
 ```
