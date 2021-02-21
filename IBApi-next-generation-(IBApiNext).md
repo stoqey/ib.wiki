@@ -33,7 +33,7 @@ On functions that return a list (such as getPositions or getAccountSummaries), t
 Example:
 ```
 /**
- * Create subscription to receive the positions on all accessible accounts.
+ * Create a subscription to receive the positions on all accessible accounts.
  */
 getPositions(incrementalUpdates: boolean): Observable<PositionsUpdate>
 
