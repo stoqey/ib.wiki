@@ -90,8 +90,8 @@ IBApiNext does support automatic reconnection with a configurable re-connection 
 After a re-connect, observed subscriptions will be renewed so that rxjs Observables continue to work. You do not need to care about re-requesting PnLs, positions, market-data, ... after a connection-loss. IBApiNext will do it for you.<br>
 Also, IBApiNext does run a watchdog that constantly polls TWS to ensure that dead connections are detected early w/o relying on socket termination events.
 
-Preview is available on https://github.com/stoqey/ib/tree/api-next
-IBApiNext: https://github.com/stoqey/ib/tree/api-next/src/api-next
-"IB Shell" tools: https://github.com/stoqey/ib/tree/api-next/src/tools
+Preview is available on https://github.com/stoqey/ib/tree/api-next<br>
+IBApiNext: https://github.com/stoqey/ib/tree/api-next/src/api-next<br>
+"IB Shell" tools: https://github.com/stoqey/ib/tree/api-next/src/tools<br>
 
 Feedback is very welcome.
