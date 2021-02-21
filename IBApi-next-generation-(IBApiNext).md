@@ -26,7 +26,7 @@ apiNext.
 ```
 
 * No more Number.MAX_VALUE.
-If a value if not available, is no more Number.MAX_VALUE, but is it undefined on IBApiNext.
+If a value is not available, it is no more Number.MAX_VALUE, but is is undefined on IBApiNext.
 
 * Support for full and differntial updates<br>
 On functions that return a list, you can select if you want to get full or differential updates only.<br>
