@@ -36,7 +36,9 @@ Example:
  * Create subscription to receive the positions on all accessible accounts.
  */
 getPositions(incrementalUpdates: boolean): Observable<PositionsUpdate>
+
 ...
+
 **
  * An update on the positions.
  */
