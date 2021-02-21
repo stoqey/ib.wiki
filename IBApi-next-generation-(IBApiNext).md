@@ -91,6 +91,7 @@ After a re-connect, observed subscriptions will be renewed so that rxjs Observab
 Also, IBApiNext does run a watchdog that constantly polls TWS to ensure that dead connections are detected early w/o relying on socket termination events.<br><br>
 Example (account-summary app, started before IB Gateway, with -watch and -log=debug, so you can see what it does):<br>
 ```
+node .\dist\tools\account-summary.js -watch -log=debug
 [16:27:24] [DEBUG] [IBApiNext]: connect(undefined)
 [16:27:24] [INFO] [IBApiAutoConnection]: Connecting to TWS with client id 0
 [16:27:24] [ERROR] [TWS]: connect ECONNREFUSED 127.0.0.1:4002 - Code: 502 - ReqId: -1
