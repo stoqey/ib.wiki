@@ -33,27 +33,26 @@ On functions that return a list (such as getPositions or getAccountSummaries), t
 Example:
 ```
 /**
+ * Create subscription to receive the positions on all accessible accounts.
+ */
+getPositions(incrementalUpdates: boolean): Observable<PositionsUpdate>
+...
+**
  * An update on the positions.
  */
 export class PositionsUpdate {
-  /** List of positions, that have been opened since last [[PositionsUpdate]]. */
-  opened: Position[] = [];
+  /** List of positions, that have been added since last [[PositionsUpdate]]. */
+  added: Position[] = [];
 
-  /** List of positions, that have been change since last [[PositionsUpdate]]. */
+  /** List of positions, that have been changed since last [[PositionsUpdate]]. */
   changed: Position[] = [];
 
-  /** List of positions, that have been closed since last [[PositionsUpdate]]. */
-  closed: Position[] = [];
+  /** List of positions, that have been removed since last [[PositionsUpdate]]. */
+  removed: Position[] = [];
 
   /** List of all currently open positions. */
   all: Position[] = [];
 }
-
-
-/**
- * Create subscription to receive the positions on all accessible accounts.
- */
-getPositions(incrementalUpdates: boolean): Observable<PositionsUpdate>
 ```
 * The "IB Shell"<br>
 Every function on the IBApiNext will have a command line tool to run to from console.<br>
