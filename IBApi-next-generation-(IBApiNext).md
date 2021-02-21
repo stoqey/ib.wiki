@@ -29,21 +29,31 @@ apiNext.
 If a value is not available, it is no more Number.MAX_VALUE, but is is undefined on IBApiNext.
 
 * Support for full and differntial updates<br>
-On functions that return a list, you can select if you want to get full or differential updates only.<br>
+On functions that return a list (such as getPositions or getAccountSummaries), the Obersvable always the delivers both, the full cached list and the diff to the previous event.<br>
 Example:
 ```
-  /**
-   * Create a subscription to receive the positions on all accessible accounts.
-   *
-   * All positions are sent on the first event.
-   * Use incrementalUpdates argument to switch between incremental or full update mode.
-   * With incremental updates, only changed positions will be sent after the initial complete list.
-   * If a positions is closed, the positions size will be 0.
-   * Without incremental updates, the complete list of positions will be sent again if any of it has changed.
-   *
-   * @param incrementalUpdates Set to true to enable incremental updates, or false to disable it.
-   */
-  getPositions(incrementalUpdates: boolean): Observable<Position[]>
+/**
+ * An update on the positions.
+ */
+export class PositionsUpdate {
+  /** List of positions, that have been opened since last [[PositionsUpdate]]. */
+  opened: Position[] = [];
+
+  /** List of positions, that have been change since last [[PositionsUpdate]]. */
+  changed: Position[] = [];
+
+  /** List of positions, that have been closed since last [[PositionsUpdate]]. */
+  closed: Position[] = [];
+
+  /** List of all currently open positions. */
+  all: Position[] = [];
+}
+
+
+/**
+ * Create subscription to receive the positions on all accessible accounts.
+ */
+getPositions(incrementalUpdates: boolean): Observable<PositionsUpdate>
 ```
 * The "IB Shell"<br>
 Every function on the IBApiNext will have a command line tool to run to from console.<br>
