@@ -89,7 +89,25 @@ node .\dist\tools\account-summary.js
 IBApiNext does support automatic reconnection with a configurable re-connection interval.<br>
 After a re-connect, observed subscriptions will be renewed so that rxjs Observables continue to work. You do not need to care about re-requesting PnLs, positions, market-data, ... after a connection-loss. IBApiNext will do it for you.<br>
 Also, IBApiNext does run a watchdog that constantly polls TWS to ensure that dead connections are detected early w/o relying on socket termination events.
-
+Example (account-summary app with -watch and -log=debug, so you can see what it does):
+```
+node .\dist\tools\account-summary.js -watch -log=debug
+[16:17:41] [DEBUG] [IBApiNext]: connect(undefined)
+[16:17:41] [INFO] [IBApiAutoConnection]: Connecting to TWS with client id 0
+[16:17:41] [ERROR] [TWS]: connect ECONNREFUSED 127.0.0.1:4002 - Code: 502 - ReqId: -1
+[16:17:41] [DEBUG] [IBApiAutoConnection]: onDisconnected()
+[16:17:41] [INFO] [IBApiAutoConnection]: Re-Connecting to TWS in 10s...
+[16:17:41] ERROR: connect ECONNREFUSED 127.0.0.1:4002
+[16:17:51] [INFO] [IBApiAutoConnection]: Re-Connecting to TWS with client id 1
+[16:17:51] [ERROR] [TWS]: connect ECONNREFUSED 127.0.0.1:4002 - Code: 502 - ReqId: -1
+[16:17:51] [DEBUG] [IBApiAutoConnection]: onDisconnected()
+[16:17:51] [INFO] [IBApiAutoConnection]: Re-Connecting to TWS in 10s...
+[16:17:51] ERROR: connect ECONNREFUSED 127.0.0.1:4002
+[16:18:01] [INFO] [IBApiAutoConnection]: Re-Connecting to TWS with client id 2
+[16:18:01] [ERROR] [TWS]: connect ECONNREFUSED 127.0.0.1:4002 - Code: 502 - ReqId: -1
+[16:18:01] [DEBUG] [IBApiAutoConnection]: onDisconnected()
+[16:18:01] [INFO] [IBApiAutoConnection]: Re-Connecting to TWS in 10s...
+```
 Preview is available on https://github.com/stoqey/ib/tree/api-next<br>
 IBApiNext: https://github.com/stoqey/ib/tree/api-next/src/api-next<br>
 "IB Shell" tools: https://github.com/stoqey/ib/tree/api-next/src/tools<br>
