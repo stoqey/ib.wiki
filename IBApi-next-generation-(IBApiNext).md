@@ -1,7 +1,7 @@
 # Abstract
 
 IBApiNext will be second API interface, in parallel to the IBApi.<br>
-While the goal of IBApi is it to replace the official TWS API as close as possible, IBApiNext will add additional convenience that makes developer-life easier. 
+While the goal of IBApi is it to replicate the official TWS API as close as possible, IBApiNext will add additional convenience that makes developer-life easier. 
 
 # Features
 
