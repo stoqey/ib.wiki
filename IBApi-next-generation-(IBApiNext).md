@@ -91,5 +91,7 @@ After a re-connect, observed subscriptions will be renewed so that rxjs Observab
 Also, IBApiNext does run a watchdog that constantly polls TWS to ensure that dead connections are detected early w/o relying on socket termination events.
 
 Preview is available on https://github.com/stoqey/ib/tree/api-next
+IBApiNext: https://github.com/stoqey/ib/tree/api-next/src/api-next
+"IB Shell" tools: https://github.com/stoqey/ib/tree/api-next/src/tools
 
 Feedback is very welcome.
